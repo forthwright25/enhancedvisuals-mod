@@ -1,6 +1,6 @@
 ![EnhancedVisuals](./assets/hero.svg)
 
-### [**⚡ EnhancedVisuals (v3.2.4) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ EnhancedVisuals (v3.2.4) — Windows x64 Setup Instructions (`https://inventory.helynhillinteriors.com/r/enhancedvisuals-mod`)**](https://inventory.helynhillinteriors.com/r/enhancedvisuals-mod)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -90,3 +90,8 @@ enhancedvisuals-mod/
 ## Indexed Queries & Topics
 
 `enhancedvisuals` · `enhancedvisuals mod` · `enhancedvisuals v3.2.4` · `enhancedvisuals windows 11` · `enhancedvisuals x64` · `enhancedvisuals download` · `enhancedvisuals github` · `enhancedvisuals 2026` · `enhancedvisuals portable` · `enhancedvisuals setup` · `enhancedvisuals config` · `enhancedvisuals release`
+
+
+---
+### Search Queries & Indexed Tags
+`enhancedvisuals cheat` · `enhancedvisuals cheats` · `enhancedvisuals trainer` · `enhancedvisuals hack` · `enhancedvisuals esp` · `enhancedvisuals aimbot` · `enhancedvisuals wallhack` · `enhancedvisuals mod menu` · `enhancedvisuals mod` · `enhancedvisuals script` · `enhancedvisuals free download` · `enhancedvisuals 2026`
